@@ -1,0 +1,43 @@
+name: Foundix WordPress migration checks
+
+on:
+  push:
+    branches:
+      - wordpress-migration
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  existing-react-build:
+    name: Preserve existing React build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+
+  wordpress-scaffold:
+    name: Validate WordPress scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+      - name: Validate theme JSON
+        run: php -r 'json_decode(file_get_contents("wordpress/wp-content/themes/foundix/theme.json"), true, 512, JSON_THROW_ON_ERROR); echo "theme.json valid";'
+      - name: Lint PHP files
+        run: |
+          find wordpress/wp-content -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
+      - name: Check required block theme files
+        run: |
+          test -f wordpress/wp-content/themes/foundix/style.css
+          test -f wordpress/wp-content/themes/foundix/theme.json
+          test -f wordpress/wp-content/themes/foundix/templates/index.html
+          echo "Required block theme files present"
