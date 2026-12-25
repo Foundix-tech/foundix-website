@@ -2,7 +2,7 @@
 /**
  * Title: Foundix services grid
  * Slug: foundix/services-grid
- * Categories: services
+ * Categories: featured
  * Description: Four editable service cards for the Foundix homepage.
  * Viewport Width: 1440
  * Inserter: true
