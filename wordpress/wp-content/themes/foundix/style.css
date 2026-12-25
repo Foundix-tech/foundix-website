@@ -9,16 +9,16 @@ License: GPL-2.0-or-later
 Text Domain: foundix
 */
 
-/* Foundix design tokens are defined in theme.json. Keep custom CSS small and semantic. */
+/* Foundix tokens: semantic color aliases point to the WordPress theme.json palette. */
 :root {
-  --fx-color-bg-canvas: #080e0d;
-  --fx-color-bg-surface: #0e1714;
-  --fx-color-bg-elevated: #14221c;
-  --fx-color-text-primary: #edf5f0;
-  --fx-color-text-secondary: #9baaa3;
-  --fx-color-brand-mint: #70e2b5;
-  --fx-color-brand-teal: #48bfa0;
-  --fx-color-border-subtle: #26332e;
+  --fx-color-bg-canvas: var(--wp--preset--color--canvas);
+  --fx-color-bg-surface: var(--wp--preset--color--surface);
+  --fx-color-bg-elevated: var(--wp--preset--color--elevated);
+  --fx-color-text-primary: var(--wp--preset--color--text-primary);
+  --fx-color-text-secondary: var(--wp--preset--color--text-secondary);
+  --fx-color-brand-mint: var(--wp--preset--color--mint);
+  --fx-color-brand-teal: var(--wp--preset--color--teal);
+  --fx-color-border-subtle: var(--wp--preset--color--border);
   --fx-space-2xs: 4px;
   --fx-space-xs: 8px;
   --fx-space-sm: 12px;
