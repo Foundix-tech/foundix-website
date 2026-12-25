@@ -1,0 +1,40 @@
+/*
+Theme Name: Foundix
+Author: Foundix
+Description: Dark-first, bilingual-ready WordPress block theme for Foundix.
+Version: 0.1.0
+Requires at least: 6.6
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+Text Domain: foundix
+*/
+
+/* Foundix tokens: semantic color aliases point to the WordPress theme.json palette. */
+:root {
+  --fx-color-bg-canvas: var(--wp--preset--color--canvas);
+  --fx-color-bg-surface: var(--wp--preset--color--surface);
+  --fx-color-bg-elevated: var(--wp--preset--color--elevated);
+  --fx-color-text-primary: var(--wp--preset--color--text-primary);
+  --fx-color-text-secondary: var(--wp--preset--color--text-secondary);
+  --fx-color-brand-mint: var(--wp--preset--color--mint);
+  --fx-color-brand-teal: var(--wp--preset--color--teal);
+  --fx-color-border-subtle: var(--wp--preset--color--border);
+  --fx-space-2xs: 4px;
+  --fx-space-xs: 8px;
+  --fx-space-sm: 12px;
+  --fx-space-md: 16px;
+  --fx-space-lg: 24px;
+  --fx-space-xl: 32px;
+  --fx-radius-sm: 4px;
+  --fx-radius-md: 8px;
+  --fx-radius-lg: 16px;
+  --fx-radius-full: 9999px;
+}
+
+html { scroll-behavior: smooth; }
+body { min-width: 320px; }
+a { text-underline-offset: 0.2em; }
+.wp-site-blocks { overflow: clip; }
+.wp-block-button__link { transition: transform .2s ease, background-color .2s ease; }
+.wp-block-button__link:hover { transform: translateY(-2px); }
+:focus-visible { outline: 2px solid var(--fx-color-brand-mint); outline-offset: 3px; }

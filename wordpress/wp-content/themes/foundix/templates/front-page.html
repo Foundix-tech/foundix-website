@@ -1,0 +1,27 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+  <!-- wp:pattern {"slug":"foundix/hero"} /-->
+  <!-- wp:pattern {"slug":"foundix/services-grid"} /-->
+  <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|3xl","bottom":"var:preset|spacing|3xl"}}},"layout":{"type":"constrained"}} -->
+  <div class="wp-block-group alignwide">
+    <!-- wp:heading {"level":2} -->
+    <h2 class="wp-block-heading">Selected directions</h2>
+    <!-- /wp:heading -->
+    <!-- wp:paragraph -->
+    <p>Explore the kinds of digital experiences we are developing. Concept work is labelled clearly and is not presented as client case studies.</p>
+    <!-- /wp:paragraph -->
+    <!-- wp:query {"queryId":1,"query":{"perPage":3,"postType":"foundix_project","order":"desc","orderBy":"date"},"layout":{"type":"default"}} -->
+    <div class="wp-block-query">
+      <!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+        <!-- wp:post-featured-image {"isLink":true} /-->
+        <!-- wp:post-title {"isLink":true} /-->
+        <!-- wp:post-excerpt /-->
+      <!-- /wp:post-template -->
+    </div>
+    <!-- /wp:query -->
+  </div>
+  <!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
