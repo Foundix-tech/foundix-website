@@ -38,7 +38,7 @@
       "fluid": true,
       "fontFamilies": [
         { "fontFamily": "Manrope, system-ui, sans-serif", "name": "Manrope", "slug": "manrope" },
-        { "fontFamily": ""DM Mono", ui-monospace, monospace", "name": "DM Mono", "slug": "dm-mono" }
+        { "fontFamily": "\"DM Mono\", ui-monospace, monospace", "name": "DM Mono", "slug": "dm-mono" }
       ],
       "fontSizes": [
         { "slug": "small", "name": "Small", "size": "14px", "fluid": { "min": "13px", "max": "14px" } },
